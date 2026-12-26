@@ -9,7 +9,7 @@ import {
   TwitterIcon,
 } from "./Icons.jsx";
 
-export default function Navbar({ personal, socials }) {
+export default function Navbar({ personal, socials, onOpenArcade }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
 
@@ -43,7 +43,17 @@ export default function Navbar({ personal, socials }) {
   return (
     <header className={`site-header ${hidden ? "is-hidden" : ""}`}>
       <nav className="header-nav">
-        <a href="#hero" className="brand-link">
+        <a
+          href="#/flappy"
+          className="brand-link"
+          title="Click for a random game!"
+          onClick={(e) => {
+            if (onOpenArcade) {
+              e.preventDefault();
+              onOpenArcade();
+            }
+          }}
+        >
           <span>&gt;</span> {handle}
         </a>
 
