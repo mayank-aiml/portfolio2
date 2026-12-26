@@ -23,9 +23,9 @@ export const portfolioData = {
 
   // Hero bottom stats bar (animated count-up)
   stats: [
-    { value: 10, suffix: "+", label: "Happy Clients" },
-    { value: 25, suffix: "+", label: "Projects Done" },
-    { value: 99, suffix: "%", label: "Satisfaction" },
+    { value: 3, suffix: "", label: "Current Study Year" },
+    { value: 5, suffix: "+", label: "Projects Done" },
+    { value: 4, suffix: "+", label: "Group Projects" },
   ],
 
   // Social links (leave any empty "" to hide)

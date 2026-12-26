@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Reveal from "./Reveal.jsx";
-import { GithubIcon, GlobeIcon, InstagramIcon, LinkedinIcon, TwitterIcon } from "./Icons.jsx";
+import { GithubIcon, GlobeIcon, InstagramIcon, LinkedinIcon, MailIcon, TwitterIcon } from "./Icons.jsx";
 
 export default function Contact({ personal, socials, contact }) {
   const [imgError, setImgError] = useState(false);
@@ -44,7 +44,8 @@ export default function Contact({ personal, socials, contact }) {
 
             {personal.email && (
               <a href={`mailto:${personal.email}`} className="contact-email-btn">
-                {personal.email}
+                <MailIcon size={15} />
+                <span>{personal.email}</span>
               </a>
             )}
 

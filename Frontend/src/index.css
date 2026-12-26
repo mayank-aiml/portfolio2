@@ -983,12 +983,17 @@ ul {
 .contact-email-btn {
   margin-top: 2rem;
   display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
   border: 1px solid var(--terminal-signal);
-  padding: 0.5rem 1rem;
+  padding: 0.65rem 1.15rem;
   font-family: var(--font-mono);
-  font-size: 0.875rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  line-height: 1;
   color: var(--terminal-signal);
-  transition: background-color 0.2s, color 0.2s;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+  word-break: break-all;
 }
 
 .contact-email-btn:hover {
